@@ -62,16 +62,16 @@ def generate(seed: int = 7, minutes: int = 60, events_per_s: float = 20.0, mid_t
         if t >= end:
             break
         u, side = rng.random(), rng.choice("BA")
-        if u < 0.50:  # limit order, 1 or more ticks away from the opposite best price
+        if u < 0.46:  # limit order, 1 or more ticks away from the opposite best price
             distance = 1 + min(int(rng.expovariate(0.35)), 12)
             px = best("A") - distance if side == "B" else best("B") + distance
             add(t, side, px, 100 * rng.randint(1, 5))
-        elif u < 0.88:  # cancel a random live order, always leaving some depth
-            i = rng.randrange(len(ids))
-            ids[i], ids[-1] = ids[-1], ids[i]
-            oid = ids.pop()
-            if oid not in where:
-                continue
+        elif u < 0.86:  # cancel a random live order, always leaving some depth
+            oid = None
+            while oid not in where:
+                i = rng.randrange(len(ids))
+                ids[i], ids[-1] = ids[-1], ids[i]
+                oid = ids.pop()
             side, px = where[oid]
             if len(book[side]) < 4:
                 ids.append(oid)

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 306" role="img" aria-label="A simulated order joins the back of the queue and fills only after the 500 shares ahead of it have traded or been canceled"><rect x=".5" y=".5" width="959" height="305" rx="12" fill="#fff" stroke="#d9dee4"/><g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="400" y="34" font-size="13" fill="#5a6472">front of the queue</text><text x="916" y="34" font-size="13" fill="#5a6472" text-anchor="end">back</text>
+<text x="28" y="72" font-size="16" font-weight="700" fill="#191919">1. Our order joins the back</text><text x="28" y="94" font-size="14" fill="#5a6472">500 shares are ahead of it</text>
+<rect x="400" y="50" width="216" height="50" rx="5" fill="#c9d1da"/><text x="508.0" y="81" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">300</text>
+<rect x="620" y="50" width="146" height="50" rx="5" fill="#c9d1da"/><text x="693.0" y="81" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">200</text>
+<rect x="770" y="50" width="146" height="50" rx="5" fill="#257de0"/><text x="843.0" y="81" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">ours: 100</text>
+<text x="28" y="162" font-size="16" font-weight="700" fill="#191919">2. A trade takes 300 shares</text><text x="28" y="184" font-size="14" fill="#5a6472">Still 200 ahead, so we don't fill</text>
+<rect x="400" y="140" width="216" height="50" rx="5" fill="none" stroke="#9aa5b1" stroke-dasharray="4 4"/><text x="508.0" y="171" font-size="15" font-weight="600" fill="#5a6472" text-anchor="middle">traded</text>
+<rect x="620" y="140" width="146" height="50" rx="5" fill="#c9d1da"/><text x="693.0" y="171" font-size="15" font-weight="600" fill="#191919" text-anchor="middle">200</text>
+<rect x="770" y="140" width="146" height="50" rx="5" fill="#257de0"/><text x="843.0" y="171" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">ours: 100</text>
+<text x="28" y="252" font-size="16" font-weight="700" fill="#191919">3. The next 300 shares trade</text><text x="28" y="274" font-size="14" fill="#5a6472">200 ahead go first, then ours fills</text>
+<rect x="400" y="230" width="216" height="50" rx="5" fill="none" stroke="#9aa5b1" stroke-dasharray="4 4"/><text x="508.0" y="261" font-size="15" font-weight="600" fill="#5a6472" text-anchor="middle">traded</text>
+<rect x="620" y="230" width="146" height="50" rx="5" fill="none" stroke="#9aa5b1" stroke-dasharray="4 4"/><text x="693.0" y="261" font-size="15" font-weight="600" fill="#5a6472" text-anchor="middle">traded</text>
+<rect x="770" y="230" width="146" height="50" rx="5" fill="#b84a10"/><text x="843.0" y="261" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">ours: filled</text>
+</g></svg>
