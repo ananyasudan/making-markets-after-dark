@@ -1,0 +1,7 @@
+databento>=0.93
+pandas>=2.2
+numpy
+matplotlib
+scipy
+scikit-learn>=1.5
+pybind11>=2.12   # build-time, for the Python module

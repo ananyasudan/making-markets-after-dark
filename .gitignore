@@ -1,0 +1,26 @@
+# Licensed market data and anything computed from it: never commit
+data/
+results/
+figures/
+*.dbn
+*.dbn.zst
+*.zst
+*.mbo
+
+# Secrets
+.env
+*.key
+.databento_key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# C++ build output
+build/
+cmake-build-*/
+
+# macOS
+.DS_Store
